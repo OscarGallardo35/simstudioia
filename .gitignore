@@ -1,0 +1,11 @@
+.env
+.env.local
+.env.production
+*.log
+node_modules/
+.next/
+dist/
+build/
+.DS_Store
+.vscode/
+.idea/
